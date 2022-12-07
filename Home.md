@@ -3,4 +3,4 @@ Please install Android App below from Google Play Store to start configuring you
 
 [WiRiO3 Device Configurator](https://play.google.com/store/apps/details?id=com.wirio3.wifi_provision)
 
-[Setup Instruction](https://github.com/khgoh99/wirio3doc-gen/pdf/WiRIO3%20Device%20Configuration%20Manual.pdf)
+[Setup Instruction](https://github.com/khgoh99/wirio3doc-gen/blob/main/pdf/WiRIO3%20Device%20Configuration%20Manual.pdf)
